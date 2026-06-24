@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Haven - Premium Coffee Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-coffee"></i> Coffee Haven
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" class="search-icon"><i class="fas fa-search"></i></a>
+                <a href="#" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>FRESH BREWED DAILY</h1>
+            <p>Experience the Perfect Cup of Coffee</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Explore Menu</button>
+                <button class="btn btn-secondary">Book a Table</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="menu" class="featured-products">
+        <div class="container">
+            <h2>Our Signature Blends</h2>
+            <p class="section-subtitle">Handpicked Coffee from Around the World</p>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b3f4?w=500&h=500&fit=crop" alt="Signature Blend">
+                    </div>
+                    <div class="product-info">
+                        <h3>Signature Blend</h3>
+                        <p class="product-desc">Rich, smooth, and perfectly balanced</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">$4.50</span>
+                            <button class="btn-add"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1495474472645-4c71bcdd2e18?w=500&h=500&fit=crop" alt="Seasonal Special">
+                    </div>
+                    <div class="product-info">
+                        <h3>Seasonal Special</h3>
+                        <p class="product-desc">Limited edition seasonal roast</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">$5.50</span>
+                            <button class="btn-add"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&h=500&fit=crop" alt="Cold Brew">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cold Brew Delights</h3>
+                        <p class="product-desc">Smooth and refreshing cold brew</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half"></i>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">$4.00</span>
+                            <button class="btn-add"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>Welcome to Coffee Haven, where passion for coffee meets exceptional service. Since 2008, we've been sourcing the finest coffee beans from sustainable farms around the world.</p>
+                    <p>Our commitment to quality, sustainability, and community has made us a beloved destination for coffee enthusiasts. Every cup tells a story of craftsmanship and dedication.</p>
+                    <ul class="about-features">
+                        <li><i class="fas fa-leaf"></i> Sustainable Sourcing</li>
+                        <li><i class="fas fa-fire"></i> Fresh Roasted Daily</li>
+                        <li><i class="fas fa-users"></i> Community Focused</li>
+                        <li><i class="fas fa-heart"></i> Passion for Quality</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&h=400&fit=crop" alt="Coffee Shop Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Section -->
+    <section class="full-menu">
+        <div class="container">
+            <h2>Complete Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-category">
+                    <h3>Espresso Drinks</h3>
+                    <ul>
+                        <li>
+                            <span class="menu-item">Americano</span>
+                            <span class="menu-price">8000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Cappuccino</span>
+                            <span class="menu-price">10000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Macchiato</span>
+                            <span class="menu-price">7500ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Espresso</span>
+                            <span class="menu-price">6000ks</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Specialty Drinks</h3>
+                    <ul>
+                        <li>
+                            <span class="menu-item">Latte</span>
+                            <span class="menu-price">8000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Mocha</span>
+                            <span class="menu-price">8000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Flat White</span>
+                            <span class="menu-price">8000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Cortado</span>
+                            <span class="menu-price">8000ks</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Iced Collection</h3>
+                    <ul>
+                        <li>
+                            <span class="menu-item">Iced Latte</span>
+                            <span class="menu-price">10000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Cold Brew</span>
+                            <span class="menu-price">8000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Iced Mocha</span>
+                            <span class="menu-price">12000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Iced Cappuccino</span>
+                            <span class="menu-price">8000ks</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Signature Blends</h3>
+                    <ul>
+                        <li>
+                            <span class="menu-item">House Blend</span>
+                            <span class="menu-price">6000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Dark Roast</span>
+                            <span class="menu-price">8000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Medium Roast</span>
+                            <span class="menu-price">8000ks</span>
+                        </li>
+                        <li>
+                            <span class="menu-item">Single Origin</span>
+                            <span class="menu-price">12000ks</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Our Space</h2>
+            <p class="section-subtitle">Experience Our Cozy Ambiance</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1495474472645-4c71bcdd2e18?w=400&h=400&fit=crop" alt="Coffee Making">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688755566?w=400&h=400&fit=crop" alt="Coffee Shop Interior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400&h=400&fit=crop" alt="Customers Enjoying">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=400&fit=crop" alt="Coffee Details">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b3f4?w=400&h=400&fit=crop" alt="Latte Art">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=400&fit=crop" alt="Cold Brew">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <h2>Customer Reviews</h2>
+            <p class="section-subtitle">What Our Customers Say</p>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"The best coffee in town! The atmosphere is cozy and the staff is incredibly friendly. I come here every morning!"</p>
+                    <p class="review-author">- Than Thar</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Premium quality coffee at reasonable prices. The latte art is amazing and the pastries are fresh. Highly recommended!"</p>
+                    <p class="review-author">- Min Lwin</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half"></i>
+                    </div>
+                    <p class="review-text">"A wonderful place to relax with friends. Great coffee selection and beautiful interior design. Perfect for working or socializing."</p>
+                    <p class="review-author">- May Thu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Find Us Here</h2>
+            
+            <div class="locations-grid">
+                <div class="location-card">
+                    <h3>Downtown Location</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 12 Main Street, Downtown</p>
+                    <p><i class="fas fa-phone"></i> +959446031463</p>
+                    <p><i class="fas fa-clock"></i> Mon-Fri: 6AM - 8PM</p>
+                    <p><i class="fas fa-clock"></i> Sat-Sun: 8AM - 6PM</p>
+                </div>
+
+                <div class="location-card">
+                    <h3>Midtown Branch</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 45 Sakawar, Midtown</p>
+                    <p><i class="fas fa-phone"></i> +959674742208</p>
+                    <p><i class="fas fa-clock"></i> Mon-Fri: 7AM - 9PM</p>
+                    <p><i class="fas fa-clock"></i> Sat-Sun: 9AM - 7PM</p>
+                </div>
+
+                <div class="location-card">
+                    <h3>Uptown Hub</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 78 Chan Mya Thar Si, Uptown</p>
+                    <p><i class="fas fa-phone"></i> +95942037856</p>
+                    <p><i class="fas fa-clock"></i> Mon-Fri: 6:30AM - 8:30PM</p>
+                    <p><i class="fas fa-clock"></i> Sat-Sun: 8:30AM - 8PM</p>
+                </div>
+            </div>
+
+            <div class="newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <p>Get updates on new blends, special offers, and events</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Coffee Haven</h4>
+                    <p>Premium coffee sourced ethically from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: maythukyaw@coffeehaven.com</p>
+                    <p>Phone: +959446031463</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Coffee Haven. All rights reserved. | Privacy Policy | Terms & Conditions</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
